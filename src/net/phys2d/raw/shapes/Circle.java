@@ -46,7 +46,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public strictfp class Circle extends AbstractShape implements DynamicShape {
+public class Circle extends AbstractShape implements DynamicShape {
 	/** The radius of the circle */
 	private float radius;
         

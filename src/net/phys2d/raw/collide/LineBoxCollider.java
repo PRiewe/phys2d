@@ -49,7 +49,7 @@ import net.phys2d.raw.shapes.Line;
  * 
  * @author Kevin Glass
  */
-public strictfp class LineBoxCollider implements Collider {
+public class LineBoxCollider implements Collider {
 	/** The single instance of this class */
 	private static LineBoxCollider single = new LineBoxCollider();
 	

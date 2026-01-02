@@ -51,7 +51,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public strictfp class BasicJoint implements Joint {
+public class BasicJoint implements Joint {
 	/** The next ID to be used */
 	private static int NEXT_ID = 0;
 	

@@ -48,7 +48,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public strictfp class Arbiter {
+public class Arbiter {
 	/** The maximum number of points of contact */
 	public static final int MAX_POINTS = 10;
 

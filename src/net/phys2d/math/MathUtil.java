@@ -48,7 +48,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public final strictfp class MathUtil {
+public final class MathUtil {
 	/** Prevent construction */
 	private MathUtil() {}
 	

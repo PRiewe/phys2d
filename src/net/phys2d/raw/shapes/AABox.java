@@ -42,7 +42,7 @@ package net.phys2d.raw.shapes;
  * 
  * @author Kevin Glass
  */
-public strictfp class AABox {
+public class AABox {
 	/** The width of the box */
 	private float width;
 	/** The height of the box */

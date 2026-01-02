@@ -48,7 +48,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public strictfp class Box extends AbstractShape implements DynamicShape {
+public class Box extends AbstractShape implements DynamicShape {
 	/** The size of the box */
 	private Vector2f size = new Vector2f();
         

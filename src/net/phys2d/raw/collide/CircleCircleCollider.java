@@ -51,7 +51,7 @@ import net.phys2d.raw.shapes.Circle;
  * 
  * @author Kevin Glass
  */
-public strictfp class CircleCircleCollider implements Collider {	
+public class CircleCircleCollider implements Collider {	
 	/**
 	 * @see net.phys2d.raw.collide.Collider#collide(net.phys2d.raw.Contact[], net.phys2d.raw.Body, net.phys2d.raw.Body)
 	 */

@@ -49,7 +49,7 @@ import net.phys2d.raw.collide.FeaturePair;
  * 
  * @author Kevin Glass
  */
-public strictfp class Contact {
+public class Contact {
 	// TODO: the positions are absolute, right? if not make them so
 	/** The position of the contact */
 	Vector2f position = new Vector2f();

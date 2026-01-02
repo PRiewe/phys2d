@@ -47,7 +47,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public strictfp class Matrix2f {
+public class Matrix2f {
 	/** The first column of the matrix */
 	public Vector2f col1 = new Vector2f();
 	/** The second column of the matrix */

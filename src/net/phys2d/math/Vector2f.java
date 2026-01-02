@@ -47,7 +47,7 @@ import java.io.Serializable;
  * 
  * @author Kevin Glass
  */
-public strictfp class Vector2f implements ROVector2f, Serializable {
+public class Vector2f implements ROVector2f, Serializable {
 	/** The x component of this vector */
 	public float x;
 	/** The y component of this vector */
