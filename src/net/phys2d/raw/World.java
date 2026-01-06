@@ -53,7 +53,7 @@ import net.phys2d.raw.strategies.BruteCollisionStrategy;
  * 
  * @author Kevin Glass
  */
-public strictfp class World extends CollisionSpace {
+public class World extends CollisionSpace {
 	/** The joints contained in the world */
 	private JointList joints = new JointList(); 
 	/** The direction and force of gravity */

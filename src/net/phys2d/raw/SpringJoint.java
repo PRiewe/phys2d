@@ -53,7 +53,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Gideon Smeding
  */
-public strictfp class SpringJoint implements Joint {
+public class SpringJoint implements Joint {
 	/** The next ID to be used */
 	public static int NEXT_ID = 0;
 	

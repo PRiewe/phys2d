@@ -47,7 +47,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public strictfp class Line extends AbstractShape implements DynamicShape {
+public class Line extends AbstractShape implements DynamicShape {
 	/** The start point of the line */
 	private ROVector2f start;
 	/** The end point of the line */

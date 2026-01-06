@@ -54,7 +54,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public strictfp class ElasticJoint implements Joint {
+public class ElasticJoint implements Joint {
 	/** The next ID to be used */
 	public static int NEXT_ID = 0;
 	

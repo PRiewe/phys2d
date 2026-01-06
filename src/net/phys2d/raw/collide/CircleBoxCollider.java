@@ -51,7 +51,7 @@ import net.phys2d.raw.shapes.Circle;
  * 
  * @author Kevin Glass
  */
-public strictfp class CircleBoxCollider extends BoxCircleCollider {
+public class CircleBoxCollider extends BoxCircleCollider {
 	/** The single instance of this collider to exist */
 	private static CircleBoxCollider single = new CircleBoxCollider();
 	

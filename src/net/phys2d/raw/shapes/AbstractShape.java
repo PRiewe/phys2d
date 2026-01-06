@@ -45,7 +45,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public strictfp abstract class AbstractShape implements Shape {
+public abstract class AbstractShape implements Shape {
 	/** The circular bounds that fit the shape based on the position of the body */
 	protected AABox bounds;
 	

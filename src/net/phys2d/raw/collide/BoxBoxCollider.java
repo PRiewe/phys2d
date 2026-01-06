@@ -57,7 +57,7 @@ import net.phys2d.raw.shapes.Box;
  * 
  * @author Kevin Glass
  */
-public strictfp class BoxBoxCollider implements Collider {
+public class BoxBoxCollider implements Collider {
 
 //	 Box vertex and edge numbering:
 	//

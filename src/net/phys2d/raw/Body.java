@@ -52,7 +52,7 @@ import net.phys2d.raw.shapes.Shape;
  * 
  * @author Kevin Glass
  */
-public strictfp class Body {
+public class Body {
 	/** The next ID to be assigned */
 	private static int NEXT_ID = 0;
 	/** The maximum value indicating that body won't move */

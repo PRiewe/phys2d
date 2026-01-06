@@ -50,7 +50,7 @@ import net.phys2d.math.Vector2f;
  * 
  * @author Kevin Glass
  */
-public strictfp class FixedJoint implements Joint {
+public class FixedJoint implements Joint {
 	/** The next ID to be used */
 	public static int NEXT_ID = 0;
 	
